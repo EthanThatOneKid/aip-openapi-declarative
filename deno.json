@@ -1,0 +1,31 @@
+{
+  "name": "@examples/aip-openapi-declarative",
+  "version": "0.0.0",
+  "nodeModulesDir": "auto",
+  "importMap": "./import_map.json",
+  "exports": {
+    ".": "./src/mod.ts"
+  },
+  "tasks": {
+    "dev": "deno run -A --watch src/api/server/main.ts",
+    "generate": "deno run -A generate.ts",
+    "fmt": "deno fmt",
+    "lint": "deno lint",
+    "check": "deno check ./src/**/*.ts",
+    "test": "deno test -A"
+  },
+  "fmt": {
+    "exclude": [
+      "src/api/openapi/generated/**"
+    ]
+  },
+  "lint": {
+    "exclude": [
+      "src/api/openapi/generated/**"
+    ],
+    "rules": {
+      "tags": ["recommended"],
+      "exclude": ["require-await"]
+    }
+  }
+}

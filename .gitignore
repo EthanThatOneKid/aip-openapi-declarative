@@ -1,0 +1,6 @@
+.DS_Store
+.env
+
+# Deno cache / npm artifacts (kept outside repo by default, but harmless)
+node_modules/
+
